@@ -4,12 +4,14 @@
 
 <img align="right" width="400px" height="400px" src="https://raw.githubusercontent.com/ng-model/ng-model/master/workingHard.gif"/>
 
+
+
 <br>
 <br>
 <br>
 
 <h3 align="left">💻 My skills :</h3>
-<p>React, Next.js, TypeScript, JavaScript, Tailwind CSS, State Management (Context API, Redux Toolkit), Responsive Design, Figma to Code, REST APIs (Fetch, Axios), Git & GitHub, Deployment (Vercel, Netlify)</p>
+<h5>React, Next.js, TypeScript, JavaScript, Tailwind CSS, State Management (Context API, Redux Toolkit), Responsive Design, Figma to Code, REST APIs (Fetch, Axios), Git & GitHub, Deployment (Vercel, Netlify)</h5>
 
 <br>
 <br>
@@ -32,13 +34,9 @@
     <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="next" width="40" height="40"/> </a> 
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>  
-  <a href="https://www.redux-toolkit.js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="typescript" width="40" height="40"/> </a>  
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="mysql" width="40" height="40"/> </a>
+  <a href="https://www.redux-toolkit.js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux-tlk" width="40" height="40"/> </a>  
+  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a>
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
   </p>
 
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=estakhrian&show_icons=true&locale=en&layout=compact" alt="estakhrian" /></p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=estakhrian&show_icons=true&locale=en" alt="estakhrian" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=estakhrian&" alt="estakhrian" /></p>

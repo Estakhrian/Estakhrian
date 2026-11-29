@@ -1,21 +1,22 @@
 <img height="330px" width="100%" src="./f6c048c177e9ed0a52940fdf7b67d492.jpg"/>
 <h1 align="center">Hi 👋, I'm Alireza Estakhrian</h1>
 <h3 align="center">A passionate frontend developer from Iran</h3>
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=estakhrian" alt="estakhrian" /></a> </p>
 
 <img align="right" width="400px" height="400px" src="https://raw.githubusercontent.com/ng-model/ng-model/master/workingHard.gif"/>
 - 👯 I’m looking to collaborate on **frontend project**
 
 
-- 💬 Ask me about **HTML5,Css3,Flexbox,Gridcss,Tailwindcss,Javascript,React.ja,Next.js,Typescript, RegEx**
+- 💬 Ask me about
+**HTML5,Css3,Tailwindcss,Javascript,React.js,Next.js,TypeScript, RegEx**
 
 - 📫 How to reach me **estakhrianweb@gmail.com**
-- **alirezaestakhrian@gmail.com**
+**alirezaestakhrian@gmail.com**
 
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://instagram.com/estakhrian-web" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@estakhrian-web" height="30" width="40" /></a>
+  <a href="https://https://www.linkedin.com/in/alireza-estakhrian/" target="blank"><img align="center" src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="@estakhrian-web" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>

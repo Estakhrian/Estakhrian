@@ -6,18 +6,16 @@
 <img align="right" width="400px" height="400px" src="https://raw.githubusercontent.com/ng-model/ng-model/master/workingHard.gif"/>
 - 👯 I’m looking to collaborate on **frontend project**
 
-- 👨‍💻 All of my projects are available in my githube account at [https://github.com/Estakhrian](https://github.com/Estakhrian)
 
-- 💬 Ask me about **HTML5,Css3,Flexbox,Gridcss,Tailwindcss,Javascript,
-  React JS,Vue JS,Typescript, RegEx**
+- 💬 Ask me about **HTML5,Css3,Flexbox,Gridcss,Tailwindcss,Javascript,React.ja,Next.js,Typescript, RegEx**
 
 - 📫 How to reach me **estakhrianweb@gmail.com**
+- **alirezaestakhrian@gmail.com**
 
-- ⚡ Fun fact **I am funny Programmer**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://instagram.com/@estakhrian-web" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@estakhrian-web" height="30" width="40" /></a>
+<a href="https://instagram.com/estakhrian-web" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@estakhrian-web" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>

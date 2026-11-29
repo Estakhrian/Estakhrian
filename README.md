@@ -3,28 +3,28 @@
 <h3 align="center">A passionate frontend developer from Iran</h3>
 
 <img align="right" width="400px" height="400px" src="https://raw.githubusercontent.com/ng-model/ng-model/master/workingHard.gif"/>
+<br>
 💼Open to remote front-end developer roles
 
+<br>
+<br>
+<br>
 
-
-  - 💻 My skills :<br>
+  <h3 align="left">💻 My skills :</h3>
 **React, Next.js, TypeScript, JavaScript, Tailwind CSS, State Management (Context API, Redux Toolkit), Responsive Design, Figma to Code, REST APIs (Fetch, Axios), Git & GitHub, Deployment (Vercel, Netlify)**
 
-
-
-- 📫 How to reach me:<br>
-Email: **estakhrianweb@gmail.com**<br>  LinkedIn:**https://www.linkedin.com/in/alireza-estakhrian/**
-
-
+<br>
+<br>
+<br>
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
   <a href="mailto:estakhrianweb@gmail.com" target="blank"><img align="center" src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" alt="@estakhrian-web" height="30" width="40" /></a>
-
-  <a href="https://www.linkedin.com/in/alireza-estakhrian/" target="blank"><img align="center" src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="@estakhrian-web" height="30" width="40" /></a>
-  <a href="https://instagram.com/estakhrian-web" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@estakhrian-web" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/alireza-estakhrian/" target="blank"><img align="center" src="https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="@estakhrian-web" height="30" width="40" /></a>
+<a href="https://instagram.com/estakhrian-web" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="@estakhrian-web" height="30" width="40" /></a>
 </p>
-
+<br>
+<br>
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"> 
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a>

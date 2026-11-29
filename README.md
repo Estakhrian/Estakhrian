@@ -1,10 +1,8 @@
 <img height="330px" width="100%" src="./f6c048c177e9ed0a52940fdf7b67d492.jpg"/>
-<h1 align="center">Hi, I'm Alireza Estakhrian</h1>
-<h3 align="center">A passionate frontend developer from Iran</h3>
+<h2 align="center">Front-End Developer | React & Next.js</h2>
+<h5 align="left">2.5+ years of hands-on experience building fast, responsive web apps and turning Figma designs into clean interfaces.<br>💼Open to remote roles.</h5>
 
 <img align="right" width="400px" height="400px" src="https://raw.githubusercontent.com/ng-model/ng-model/master/workingHard.gif"/>
-<br>
-💼Open to remote front-end developer roles
 
 <br>
 <br>

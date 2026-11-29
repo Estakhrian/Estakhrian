@@ -8,8 +8,8 @@
 <br>
 <br>
 
-  <h3 align="left">💻 My skills :</h3>
-**React, Next.js, TypeScript, JavaScript, Tailwind CSS, State Management (Context API, Redux Toolkit), Responsive Design, Figma to Code, REST APIs (Fetch, Axios), Git & GitHub, Deployment (Vercel, Netlify)**
+<h3 align="left">💻 My skills :</h3>
+<p>React, Next.js, TypeScript, JavaScript, Tailwind CSS, State Management (Context API, Redux Toolkit), Responsive Design, Figma to Code, REST APIs (Fetch, Axios), Git & GitHub, Deployment (Vercel, Netlify)</p>
 
 <br>
 <br>

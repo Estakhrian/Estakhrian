@@ -3,15 +3,14 @@
 <h3 align="center">A passionate frontend developer from Iran</h3>
 
 <img align="right" width="400px" height="400px" src="https://raw.githubusercontent.com/ng-model/ng-model/master/workingHard.gif"/>
-- 👯 I’m looking to collaborate on **frontend project**
+- 💼 **Open to remote front-end developer roles**
 
+  - 💻 My skills :
+**React, Next.js, TypeScript, JavaScript, Tailwind CSS, State Management (Context API, Redux Toolkit), Responsive Design, Figma to Code, REST APIs (Fetch, Axios), Git & GitHub, Deployment (Vercel, Netlify)**
 
-- 💬 Ask me about
-**HTML5,Css3,Tailwindcss,Javascript,
-React.js,Next.js,TypeScript,RegEx, Redux TLK**
-
-- 📫 How to reach me **estakhrianweb@gmail.com**
-**alirezaestakhrian@gmail.com**
+- 📫 How to reach me
+Email: **estakhrianweb@gmail.com**
+LinkedIn: **https://www.linkedin.com/in/alireza-estakhrian/**
 
 
 <h3 align="left">Connect with me:</h3>
@@ -29,6 +28,8 @@ React.js,Next.js,TypeScript,RegEx, Redux TLK**
     <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
  <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="next" width="40" height="40"/> </a> 
 <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a>  
+  <a href="https://www.redux-toolkit.js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="typescript" width="40" height="40"/> </a>  
+  <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="mysql" width="40" height="40"/> </a>
   <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
   </p>
 
